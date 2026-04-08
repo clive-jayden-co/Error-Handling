@@ -1,0 +1,18 @@
+<html>
+<body>
+
+<h2>Handling Errors</h2>
+
+<p id="error_message"></p>
+
+<script>
+try {
+Message ("Random Message");
+}
+catch(err) {
+document.getElementById("error_message").innerHTML = err.message;
+}
+</script>
+
+</body>
+</html>
